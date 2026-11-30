@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://evaluation-of-routing-llm-mas-clinical.github.io/sitemap.xml
